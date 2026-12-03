@@ -13,6 +13,7 @@
 ![Upscalers](https://img.shields.io/badge/upscalers-DLSS%20%7C%20FSR%20%7C%20XeSS-1ea0dc?style=flat-square&labelColor=0a1420)
 [![Latest release](https://img.shields.io/github/v/release/TekRantGaming/avp-evolution-pc-edition?style=flat-square&label=release&color=1ea0dc&labelColor=0a1420)](https://github.com/TekRantGaming/avp-evolution-pc-edition/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/TekRantGaming/avp-evolution-pc-edition/total?style=flat-square&color=1ea0dc&labelColor=0a1420)](https://github.com/TekRantGaming/avp-evolution-pc-edition/releases)
+[![Licence](https://img.shields.io/badge/licence-GPL%203.0-6b3a4a?style=flat-square&labelColor=0a1420)](LICENSE)
 
 <br>
 
@@ -187,6 +188,14 @@ The game was built in Unity, so instead of translating the Android program, this
 See [BUILDING.md](BUILDING.md). The game's scripts, shaders and assets are not in this repository, so building needs your own copy of the game: the converter in `converter` rebuilds it from that copy. The changes made to the game's own scripts are described in [docs/GAME_SCRIPT_CHANGES.md](docs/GAME_SCRIPT_CHANGES.md). The story of the port, and the rendering problems that had to be solved along the way, is in [docs/PORTING_NOTES.md](docs/PORTING_NOTES.md).
 
 </details>
+
+## License
+
+The port's own source code is licensed under the [**GNU General Public License version 3**](LICENSE) (GPL 3.0 only).
+
+- **Additional permission** (section 7 of the GPL): you may combine this code with the game's own code and assets recovered from your copy, the Unity engine and the libraries the port uses (NVIDIA DLSS, Intel XeSS, AMD FidelityFX Super Resolution 1 and the Unity Post-processing Stack), and share the result, even though they are under other licences. The GPL still applies to the port's own code.
+- The game's data and the Unity project recovered from your copy are not part of this repository and are not covered by this licence.
+- Third party code keeps its own licence: SMAA and its Unity port and AMD FidelityFX Super Resolution 1 (under `unity/Assets/PCPort`, MIT licensed), the [TRG Launcher](https://github.com/TekRantGaming/trg-launcher) (in `launcher/trg-launcher`) and the upscaler SDKs.
 
 ## Credits
 
